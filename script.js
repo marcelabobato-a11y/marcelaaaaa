@@ -1,31 +1,19 @@
-// Seleciona todos os artigos do blog
-const artigos = document.querySelectorAll("article");
+const botoes = document.querySelectorAll("button");
 
-// Percorre cada artigo
-artigos.forEach((artigo) => {
+botoes.forEach(function (botao) {
+    let curtiu = false;
 
-    // Seleciona os botões dentro do artigo
-    const botoes = artigo.querySelectorAll(".interacao button");
+    botao.addEventListener("click", botaoClicado);
 
-    // Adiciona um evento para cada botão
-    botoes.forEach((botao) => {
+    function botaoClicado() {
+        const texto = botao.querySelector("span");
 
-        botao.addEventListener("click", () => {
-
-            // Seleciona o número dentro do botão
-            const contador = botao.querySelector("span");
-
-            // Converte o valor atual para número
-            let quantidade = Number(contador.textContent);
-
-            // Aumenta a quantidade
-            quantidade++;
-
-            // Atualiza o contador na tela
-            contador.textContent = quantidade;
-
-        });
-
-    });
-
+        if (curtiu === false) {
+            texto.textContent++;
+            curtiu = true;
+        } else {
+            texto.textContent--;
+            curtiu = false;
+        }
+    }
 });

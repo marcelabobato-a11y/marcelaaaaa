@@ -1,0 +1,118 @@
+/* Estilo geral da página */
+
+body {
+    margin: 0;
+    padding: 0;
+
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+
+/* Cabeçalho */
+
+header {
+    background-color: #183C63;
+    color: #FFFFFF;
+
+    text-align: center;
+
+    max-width: 800px;
+    margin: 0 auto;
+
+    padding: 16px;
+}
+
+
+/* Conteúdo principal */
+
+main {
+    background-color: #FFFFFF;
+    color: #183C63;
+
+    max-width: 800px;
+    margin: 0 auto;
+
+    padding: 16px;
+}
+
+
+/* Artigos */
+
+article {
+    display: flex;
+    gap: 20px;
+
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+
+    border-bottom: 1px solid #dddddd;
+}
+
+
+/* Imagens */
+
+img {
+    width: 80px;
+    height: 80px;
+
+    object-fit: cover;
+}
+
+
+/* Conteúdo do artigo */
+
+.conteudo-artigo {
+    flex: 1;
+}
+
+
+/* Título */
+
+h2 {
+    margin-top: 0;
+}
+
+
+/* Autor */
+
+.artigo-autor {
+    font-weight: bold;
+}
+
+
+/* Área dos botões */
+
+.interacao {
+    display: flex;
+    gap: 10px;
+}
+
+
+/* Botões */
+
+button {
+    padding: 8px 12px;
+
+    border: none;
+    border-radius: 5px;
+
+    background-color: #183C63;
+    color: #FFFFFF;
+
+    cursor: pointer;
+}
+
+
+/* Efeito quando passar o mouse */
+
+button:hover {
+    background-color: #285b8f;
+}
+
+
+/* Número de curtidas */
+
+button span {
+    font-weight: bold;
+}
